@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casi un Bar - Bar-restaurante en Villa María, Córdoba. Comida casera, ambiente cálido y eventos inolvidables. ¡Sabor casero siempre!">
+    <title>Casi un Bar | Bar-Restaurante en Villa María, Córdoba</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Header fijo -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <span class="header__logo-casi">Casi un</span>
+                <span class="header__logo-bar">Bar</span>
+                <span class="header__logo-sub">Resto · Bar</span>
+            </div>
+            <nav class="header__nav" id="nav">
+                <a href="#inicio" class="header__nav-link">Inicio</a>
+                <a href="#menu" class="header__nav-link">Menú</a>
+                <a href="#eventos" class="header__nav-link">Eventos</a>
+                <a href="#galeria" class="header__nav-link">Galería</a>
+                <a href="#contacto" class="header__nav-link">Contacto</a>
+            </nav>
+            <div class="header__actions">
+                <a href="https://wa.me/5493534817463?text=Hola!%20Quiero%20hacer%20una%20reserva%20en%20Casi%20un%20Bar" class="btn btn--primary" target="_blank">Reservar Mesa</a>
+                <button class="header__menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                    <span class="header__menu-line"></span>
+                    <span class="header__menu-line"></span>
+                    <span class="header__menu-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero__bg">
+            <div class="hero__bg-overlay"></div>
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGLUhuBGXrdHVKzoCYXVeEgGOp_VEu2lYfWFIAp6Bu3GPY-vr5ytyI5N23xvYMcPB4WiS0LScYASwVX6kpN8jsUbC33XJf1EUEFwJkNOI4H_thyWsiaQZWTd4w17Vi10iQa8aW=s680-w680-h510-rw" alt="Exterior de Casi un Bar" class="hero__bg-image">
+        </div>
+        <div class="hero__content">
+            <h1 class="hero__title">
+                <span class="hero__title-line">Sabor casero</span>
+                <span class="hero__title-line">siempre.</span>
+            </h1>
+            <p class="hero__subtitle">Donde cada plato cuenta una historia y cada visita se siente como volver a casa.</p>
+            <div class="hero__cta">
+                <a href="#menu" class="btn btn--primary">Ver Menú</a>
+                <a href="#eventos" class="btn btn--secondary">Reservá tu Evento</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introducción / Diferenciales -->
+    <section class="differentials" id="diferenciales">
+        <div class="container">
+            <h2 class="section-title">¿Por qué <span class="text-accent">Casi un Bar</span>?</h2>
+            <p class="section-subtitle">No somos un bar más. Somos ese lugar que buscabas sin saberlo.</p>
+            
+            <div class="differentials__grid">
+                <div class="differential" data-animate="fade-up">
+                    <div class="differential__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="differential__title">Cocina Casera de Verdad</h3>
+                    <p class="differential__text">Cada plato se prepara con ingredientes frescos y recetas que heredamos de la tradición. Nada de industrial, todo de pieza a pieza.</p>
+                </div>
+                
+                <div class="differential" data-animate="fade-up" data-delay="100">
+                    <div class="differential__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 3.13C16.8604 3.3503 17.623 3.8507 18.1676 4.55231C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89317 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="differential__title">Atención Personalizada</h3>
+                    <p class="differential__text">No somos una cadena. Te atendemos como si fueras de la familia, porque para nosotros lo sos.</p>
+                </div>
+                
+                <div class="differential" data-animate="fade-up" data-delay="200">
+                    <div class="differential__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="differential__title">Ambiente Único</h3>
+                    <p class="differential__text">Madera, luz cálida y ese feeling de barrio que hace que te quieras quedar. Perfecto para cualquier momento del día.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú / Propuesta Gastronómica -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="menu__header">
+                <h2 class="section-title">Nuestro <span class="text-accent">Menú</span></h2>
+                <p class="section-subtitle">Platos que nacen del corazón de nuestra cocina. Elegí tu favorito.</p>
+            </div>
+            
+            <div class="menu__tabs">
+                <button class="menu__tab menu__tab--active" data-tab="destacados">Destacados</button>
+                <button class="menu__tab" data-tab="principales">Principales</button>
+                <button class="menu__tab" data-tab="pizzas">Pizzas</button>
+                <button class="menu__tab" data-tab="bebidas">Bebidas</button>
+            </div>
+            
+            <div class="menu__content">
+                <!-- Destacados -->
+                <div class="menu__category menu__category--active" id="destacados">
+                    <div class="menu__item" data-animate="fade-up">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnNLizuiClyjUgZgfHE1-mmUI8BpSppyXSW4785jjivT7AzI5li01PuG5uW_KJ-yMWCzSTbSJg_CHLU6FzHA09YlCeKUHwOroSYHRznKg8tvDnl1Wvi3t21AF5p4eZ0grJGmpZ=s680-w680-h510-rw" alt="Hamburguesa con papas" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Hamburguesa Casi Clásica</h3>
+                            <p class="menu__item-description">Medallón de carne casero, queso cheddar derretido, lechuga, tomate y nuestra salsa secreta. Con papas fritas crocantes.</p>
+                            <span class="menu__item-price">$4.500</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="100">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms-rUecokY_4rkE0EOkN6GdHEFtIzTYkfAew9pE4cV55NtQ33fUfULvg2jz4W1bFpnyNpot1kz46y5uVUDTC7eYT95d6G8VCS2UjYnPb4OKifS8ry68kJdwR2gvtNOT5eDKtA4Cg=s680-w680-h510-rw" alt="Almuerzo" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Lomo a la Estaca</h3>
+                            <p class="menu__item-description">Lomo de 300gr a la parrilla, acompañado de papas rústicas y ensalada fresca. Jugoso y lleno de sabor.</p>
+                            <span class="menu__item-price">$8.200</span>
+                        </div>
+                    </div>
+                    
+                    < class="menu__item" data-animate="fade-up" data-delay="200">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNLiObIJqbuQlZxI99IRCyKWgoudNaQ6-KlPrk0c3TwMZ1uvOCq5C24zzzdAQgWybuPAqnTbLGE6I0Nr3Zr6U-uQUX0DrMPf3Rdl5yY1MqH5mChDcwjX8COU0zsLENs32pLGB2ZQ=s680-w680-h510-rw" alt="Almuerzo" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Milanesa a la Napolitana</h3>
+                            <p class="menu__item-description">Milanesa de pollo empanizada, con jamón, queso gratinado y salsa fileto. Porción generosa.</p>
+                            <span class="menu__item-price">$5.800</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Principales -->
+                <div class="menu__category" id="principales">
+                    <div class="menu__item" data-animate="fade-up">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms-rUecokY_4rkE0EOkN6GdHEFtIzTYkfAew9pE4cV55NtQ33fUfULvg2jz4W1bFpnyNpot1kz46y5uVUDTC7eYT95d6G8VCS2UjYnPb4OKifS8ry68kJdwR2gvtNOT5eDKtA4Cg=s680-w680-h510-rw" alt="Almuerzo" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Costillas BBQ</h3>
+                            <p class="menu__item-description">Costillas de cerdo bañadas en nuestra salsa BBQ casera, ahumadas y tiernas. Con ensalada y papas.</p>
+                            <span class="menu__item-price">$7.500</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="100">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNLiObIJqbuQlZxI99IRCyKWgoudNaQ6-KlPrk0c3TwMZ1uvOCq5C24zzzdAQgWybuPAqnTbLGE6I0Nr3Zr6U-uQUX0DrMPf3Rdl5yY1MqH5mChDcwjX8COU0zsLENs32pLGB2ZQ=s680-w680-h510-rw" alt="Almuerzo" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Pastas Caseras</h3>
+                            <p class="menu__item-description">Ñoquis, ravioles o tallarines hechos a mano. Tu salsa favorita: fileto, bolognesa o crema con panceta.</p>
+                            <span class="menu__item-price">$4.200</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="200">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnNLizuiClyjUgZgfHE1-mmUI8BpSppyXSW4785jjivT7AzI5li01PuG5uW_KJ-yMWCzSTbSJg_CHLU6FzHA09YlCeKUHwOroSYHRznKg8tvDnl1Wvi3t21AF5p4eZ0grJGmpZ=s680-w680-h510-rw" alt="Hamburguesa con papas" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Ensaladas Frescas</h3>
+                            <p class="menu__item-description">Rúcula, mix de hojas verdes o Caesar. Con pollo grillado, queso o vegetales. Ligeras y sabrosas.</p>
+                            <span class="menu__item-price">$3.800</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizzas -->
+                <div class="menu__category" id="pizzas">
+                    <div class="menu__item" data-animate="fade-up">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltf6p0GymkCnDOIqz4Qwduf0rHqA3PD7d0uE7366yJfRO7aw49k8hvqPdij7BJZZ7RGvfmEY9mBhlBI_g0QB3_RFFxNoo7jKvSsG1Txkh59FnMkU0I4yqeL5gfLSqb3fdl8Utz=s680-w680-h510-rw" alt="Pizza" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Pizza de Muzzarella</h3>
+                            <p class="menu__item-description">Masa artesanal, salsa de tomate casera y muzzarella de primera calidad. Simple y perfecta.</p>
+                            <span class="menu__item-price">$3.200</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="100">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltf6p0GymkCnDOIqz4Qwduf0rHqA3PD7d0uE7366yJfRO7aw49k8hvqPdij7BJZZ7RGvfmEY9mBhlBI_g0QB3_RFFxNoo7jKvSsG1Txkh59FnMkU0I4yqeL5gfLSqb3fdl8Utz=s680-w680-h510-rw" alt="Pizza" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Pizza Fugazzeta</h3>
+                            <p class="menu__item-description">Masa con aire, cebolla caramelizada y queso. Para los que aman lo simple con carácter.</p>
+                            <span class="menu__item-price">$3.500</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="200">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltf6p0GymkCnDOIqz4Qwduf0rHqA3PD7d0uE7366yJfRO7aw49k8hvqPdij7BJZZ7RGvfmEY9mBhlBI_g0QB3_RFFxNoo7jKvSsG1Txkh59FnMkU0I4yqeL5gfLSqb3fdl8Utz=s680-w680-h510-rw" alt="Pizza" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Pizza Especial</h3>
+                            <p class="menu__item-description">Jamón, morrones, aceitunas, huevo y muzzarella. La que nunca falla.</p>
+                            <span class="menu__item-price">$4.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bebidas -->
+                <div class="menu__category" id="bebidas">
+                    <div class="menu__item" data-animate="fade-up">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJ9lfVhAGGscxYWsOKkdVcX8cl0L7vt5ix7a1ukANadEddcXDUU9weRcx6xkKzBBp6Z2Go2DjCTGaEsU2LFdSrPsQ344f0ObdpDWZBb79mwVYmN36_q13jzh_hRIB5KNn3RQCzaQ=s680-w680-h510-rw" alt="Bebidas" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Café Especial</h3>
+                            <p class="menu__item-description">Café de origen, tostado artesanalmente. Espresso, capuchino, cortado o como lo tomes.</p>
+                            <span class="menu__item-price">$800</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="100">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkr48kIT_fa7pJe8aiTp3kKO1dms7t5CkUm3SJx9bojGzXiZ1I7QZD4sHmUDSQxeKrN7yb_wejt9yzs7RZvhk-nftCoqixAyqzDx2VpHPEEoIV-80Khf8NeE3ksBmz9hBodaU_mhg=s680-w680-h510-rw" alt="Café" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Cervezas Artesanales</h3>
+                            <p class="menu__item-description">Rotación de cervezas locales y regionales. Consultá las opciones disponibles.</p>
+                            <span class="menu__item-price">$1.500</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu__item" data-animate="fade-up" data-delay="200">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJ9lfVhAGGscxYWsOKkdVcX8cl0L7vt5ix7a1ukANadEddcXDUU9weRcx6xkKzBBp6Z2Go2DjCTGaEsU2LFdSrPsQ344f0ObdpDWZBb79mwVYmN36_q13jzh_hRIB5KNn3RQCzaQ=s680-w680-h510-rw" alt="Bebidas" class="menu__item-image" loading="lazy">
+                        <div class="menu__item-info">
+                            <h3 class="menu__item-name">Vinos</h3>
+                            <p class="menu__item-description">Selección de vinos argentinos. Malbec, Bonarda, Torrontés. Pedí la carta completa.</p>
+                            <span class="menu__item-price">$2.800</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu__cta">
+                <a href="https://wa.me/5493534817463?text=Hola!%20Quiero%20hacer%20un%20pedido%20para%20llevar" class="btn btn--primary" target="_blank">Pedí tu Delivery</a>
+                <p class="menu__cta-note">También podés hacer reservas para comer en el local</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos y Reservas -->
+    <section class="events" id="eventos">
+        <div class="events__bg">
+            <div class="events__bg-overlay"></div>
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvBAoPCU12dtYJNMEKKPOayr9cWA_Tc20R6Xp5HNBbEjWBVrs17vUrKjyY4gQtaDJ185A1AYUIiub2ojGatlUp9LfzOE7uW_Hi06lML_TcUWGArjBJDuJjfXf0Kn7DsGrTmTljng=s680-w680-h510-rw" alt="Mural de Casi un Bar" class="events__bg-image" loading="lazy">
+        </div>
+        <div class="events__content">
+            <div class="container">
+                <h2 class="events__title">Hacé de tu evento <span class="text-accent">algo inolvidable</span></h2>
+                <p class="events__text">¿Cumpleaños, reunión de trabajo, despedida o simplemente juntarse a tomar algo? Nosotros nos encargamos de que todo salga perfecto.</p>
+                
+                <div class="events__features">
+                    <div class="events__feature" data-animate="fade-up">
+                        <div class="events__feature-number">01</div>
+                        <h3 class="events__feature-title">Espacio Flexible</h3>
+                        <p class="events__feature-text">Adaptamos el lugar a tu evento. Desde una mesa para 4 hasta una fiesta para 50.</p>
+                    </div>
+                    
+                    <div class="events__feature" data-animate="fade-up" data-delay="100">
+                        <div class="events__feature-number">02</div>
+                        <h3 class="events__feature-title">Menú Personalizado</h3>
+                        <p class="events__feature-text">Armamos menús especiales para tu ocasión. Contanos qué necesitás.</p>
+                    </div>
+                    
+                    <div class="events__feature" data-animate="fade-up" data-delay="200">
+                        <div class="events__feature-number">03</div>
+                        <h3 class="events__feature-title">Atención Dedicada</h3>
+                        <p class="events__feature-text">Un encargado se ocupa de todo para que vos solo tengas que disfrutar.</p>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/5493534817463?text=Hola!%20Quiero%20organizar%20un%20evento%20en%20Casi%20un%20Bar.%20¿Me%20pueden%20dar%20información?" class="btn btn--primary events__cta" target="_blank">Consultá por tu Evento</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Producto Estrella -->
+    <section class="signature">
+        <div class="container">
+            <div class="signature__content" data-animate="fade-up">
+                <span class="signature__label">Plato de la casa</span>
+                <h2 class="signature__title">Nuestra <span class="text-accent">Milanesa Napolitana</span></h2>
+                <p class="signature__text">No es una milanesa más. Es LA milanesa. Empanizada a mano, con jamón de calidad, queso que se derrite y salsa fileto que abraza cada bocado. Pedila con papas fritas y una ensalada fresca. No te vas a arrepentir.</p>
+                <div class="signature__price">$5.800</div>
+                <a href="https://wa.me/5493534817463?text=Hola!%20Quiero%20reservar%20una%20Milanesa%20Napolitana%20para%20llevar" class="btn btn--primary" target="_blank">Reservá tu Porción</a>
+            </div>
+            <div class="signature__image" data-animate="fade-up" data-delay="200">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNLiObIJqbuQlZxI99IRCyKWgoudNaQ6-KlPrk0c3TwMZ1uvOCq5C24zzzdAQgWybuPAqnTbLGE6I0Nr3Zr6U-uQUX0DrMPf3Rdl5yY1MqH5mChDcwjX8COU0zsLENs32pLGB2ZQ=s680-w680-h510-rw" alt="Milanesa Napolitana" class="signature__image-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2 class="section-title">Así se <span class="text-accent">siente</span> Casi un Bar</h2>
+            <p class="section-subtitle">Momentos, detalles y ese ambiente que te hace volver.</p>
+            
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--large" data-animate="fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGLUhuBGXrdHVKzoCYXVeEgGOp_VEu2lYfWFIAp6Bu3GPY-vr5ytyI5N23xvYMcPB4WiS0LScYASwVX6kpN8jsUbC33XJf1EUEFwJkNOI4H_thyWsiaQZWTd4w17Vi10iQa8aW=s680-w680-h510-rw" alt="Exterior del local" class="gallery__image" loading="lazy">
+                </div>
+                
+                <div class="gallery__item" data-animate="fade-up" data-delay="100">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvBAoPCU12dtYJNMEKKPOayr9cWA_Tc20R6Xp5HNBbEjWBVrs17vUrKjyY4gQtaDJ185A1AYUIiub2ojGatlUp9LfzOE7uW_Hi06lML_TcUWGArjBJDuJjfXf0Kn7DsGrTmTljng=s680-w680-h510-rw" alt="Mural" class="gallery__image" loading="lazy">
+                </div>
+                
+                <div class="gallery__item" data-animate="fade-up" data-delay="200">
+                    <img src="https://lh3.googleusercontent.com/proxy/wXuv9U6eVLnfEPi5iKekefuOwWRSBFxyFWtCoWh56r9tyzfqwbHimeCOutI3b26ChfshhVw8CE-8orRqbtgat4xLrmvgq_a8uIPqCFHIPnOkg5Ue4W1FFwBkgL9NGolIOP_Vq6bxvlaNkzOK__OwhTUQwbeTRZ884yCF0Q=s680-w680-h510-rw" alt="Entrada del Local" class="gallery__image" loading="lazy">
+                </div>
+                
+                <div class="gallery__item" data-animate="fade-up" data-delay="300">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJ9lfVhAGGscxYWsOKkdVcX8cl0L7vt5ix7a1ukANadEddcXDUU9weRcx6xkKzBBp6Z2Go2DjCTGaEsU2LFdSrPsQ344f0ObdpDWZBb79mwVYmN36_q13jzh_hRIB5KNn3RQCzaQ=s680-w680-h510-rw" alt="Bebidas" class="gallery__image" loading="lazy">
+                </div>
+                
+                <div class="gallery__item gallery__item--wide" data-animate="fade-up" data-delay="400">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkr48kIT_fa7pJe8aiTp3kKO1dms7t5CkUm3SJx9bojGzXiZ1I7QZD4sHmUDSQxeKrN7yb_wejt9yzs7RZvhk-nftCoqixAyqzDx2VpHPEEoIV-80Khf8NeE3ksBmz9hBodaU_mhg=s680-w680-h510-rw" alt="Café" class="gallery__image" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen <span class="text-accent">nuestros visitantes</span></h2>
+            <p class="section-subtitle">La mejor publicidad: la boca en boca.</p>
+            
+            <div class="testimonials__grid">
+                <div class="testimonial" data-animate="fade-up">
+                    <div class="testimonial__rating">★★★★★</div>
+                    <p class="testimonial__text">"Muy buena atención... muy agradable el lugar... lo recomiendo."</p>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar">M</div>
+                        <div class="testimonial__info">
+                            <span class="testimonial__name">María P.</span>
+                            <span class="testimonial__date">hace 3 meses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial" data-animate="fade-up" data-delay="100">
+                    <div class="testimonial__rating">★★★★★</div>
+                    <p class="testimonial__text">"Excelente Lugar, muy buen servicio, la comida riquísima, ambiente tranquilo y familiero, especial para festejar cumpleaños o reuniones de trabajo."</p>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar">L</div>
+                        <div class="testimonial__info">
+                            <span class="testimonial__name">Lucas R.</span>
+                            <span class="testimonial__date">hace 1 mes</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial" data-animate="fade-up" data-delay="200">
+                    <div class="testimonial__rating">★★★★★</div>
+                    <p class="testimonial__text">"Es hermoso un lugar muy tranquilo ... es como tu casa ... chiquito... rustico pero hermoso como para estar con tus amigos ..."</p>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar">A</div>
+                        <div class="testimonial__info">
+                            <span class="testimonial__name">Ana M.</span>
+                            <span class="testimonial__date">hace 2 semanas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonials__rating" data-animate="fade-up">
+                <div class="testimonials__rating-score">4.4</div>
+                <div class="testimonials__rating-stars">★★★★☆</div>
+                <div class="testimonials__rating-text">Basado en 186 reseñas de Google</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Momentos de Uso -->
+    <section class="moments">
+        <div class="container">
+            <h2 class="section-title">Un momento para <span class="text-accent">cada hora</span></h2>
+            <p class="section-subtitle">De la mañana a la noche, siempre hay una razón para pasar por Casi un Bar.</p>
+            
+            <div class="moments__grid">
+                <div class="moment" data-animate="fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkr48kIT_fa7pJe8aiTp3kKO1dms7t5CkUm3SJx9bojGzXiZ1I7QZD4sHmUDSQxeKrN7yb_wejt9yzs7RZvhk-nftCoqixAyqzDx2VpHPEEoIV-80Khf8NeE3ksBmz9hBodaU_mhg=s680-w680-h510-rw" alt="Café de la mañana" class="moment__image" loading="lazy">
+                    <div class="moment__content">
+                        <span class="moment__time">7:00 – 10:00</span>
+                        <h3 class="moment__title">El café de la mañana</h3>
+                        <p class="moment__text">Arrancá el día con un café bien hecho y algo dulce o salado para acompañar. El mejor inicio.</p>
+                    </div>
+                </div>
+                
+                <div class="moment" data-animate="fade-up" data-delay="100">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms-rUecokY_4rkE0EOkN6GdHEFtIzTYkfAew9pE4cV55NtQ33fUfULvg2jz4W1bFpnyNpot1kz46y5uVUDTC7eYT95d6G8VCS2UjYnPb4OKifS8ry68kJdwR2gvtNOT5eDKtA4Cg=s680-w680-h510-rw" alt="Almuerzo" class="moment__image" loading="lazy">
+                    <div class="moment__content">
+                        <span class="moment__time">12:00 – 15:00</span>
+                        <h3 class="moment__title">El almuerzo</h3>
+                        <p class="moment__text">Comida casera, porciones generosas y buen precio. El lugar perfecto para recargar energías.</p>
+                    </div>
+                </div>
+                
+                <div class="moment" data-animate="fade-up" data-delay="200">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnNLizuiClyjUgZgfHE1-mmUI8BpSppyXSW4785jjivT7AzI5li01PuG5uW_KJ-yMWCzSTbSJg_CHLU6FzHA09YlCeKUHwOroSYHRznKg8tvDnl1Wvi3t21AF5p4eZ0grJGmpZ=s680-w680-h510-rw" alt="Merienda o cena" class="moment__image" loading="lazy">
+                    <div class="moment__content">
+                        <span class="moment__time">19:00 – 24:00</span>
+                        <h3 class="moment__title">La cena o la previa</h3>
+                        <p class="moment__text">Bajá con amigos, pedí una pizza y unas cervezas. El lugar ideal para compartir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historia y Equipo -->
+    <section class="story">
+        <div class="container">
+            <div class="story__grid">
+                <div class="story__content" data-animate="fade-up">
+                    <span class="story__label">Nuestra historia</span>
+                    <h2 class="story__title">Nació del barrio, <span class="text-accent">para el barrio</span></h2>
+                    <p class="story__text">Casi un Bar empezó con una idea simple: crear un lugar donde la gente se sintiera como en casa. Un bar-restaurante con comida de verdad, atención de verdad y un ambiente que te hiciera volver siempre.</p>
+                    <p class="story__text">Hoy, después de tantos cumpleaños festejados, tantas cenas familiares y tantas risas con amigos, seguimos manteniendo esa esencia. Porque no somos una cadena, somos tu segundo living.</p>
+                </div>
+                
+                <div class="story__team" data-animate="fade-up" data-delay="200">
+                    <h3 class="story__team-title">El equipo</h3>
+                    <div class="story__team-members">
+                        <div class="story__team-member">
+                            <div class="story__team-avatar">C</div>
+                            <div class="story__team-info">
+                                <span class="story__team-name">Carlos</span>
+                                <span class="story__team-role">Fundador</span>
+                            </div>
+                        </div>
+                        
+                        <div class="story__team-member">
+                            <div class="story__team-avatar">L</div>
+                            <div class="story__team-info">
+                                <span class="story__team-name">Laura</span>
+                                <span class="story__team-role">Chef Principal</span>
+                            </div>
+                        </div>
+                        
+                        <div class="story__team-member">
+                            <div class="story__team-avatar">M</div>
+                            <div class="story__team-info">
+                                <span class="story__team-name">Martín</span>
+                                <span class="story__team-role">Barman</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto / Reserva -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info" data-animate="fade-up">
+                    <h2 class="contact__title">¿Querés <span class="text-accent">reservar</span>?</h2>
+                    <p class="contact__text">Escribinos por WhatsApp o completá el formulario. ¡Te esperamos!</p>
+                    
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact__detail-info">
+                                <span class="contact__detail-label">Dirección</span>
+                                <span class="contact__detail-value">Corrientes 630, Centro, Villa María, Córdoba</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7293C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1468 21.5901 20.9046 21.7335 20.6408 21.8227C20.377 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5342 11.19 18.85C8.77383 17.3147 6.72534 15.2662 5.19001 12.85C3.49998 10.2412 2.44824 7.27099 2.12001 4.18C2.09501 3.90347 2.12788 3.62476 2.21651 3.36162C2.30513 3.09849 2.44757 2.85669 2.63477 2.65162C2.82196 2.44655 3.04981 2.28271 3.30379 2.17052C3.55778 2.05833 3.83234 2.00026 4.11001 2H7.11001C7.5953 1.99523 8.06579 2.16708 8.43376 2.48353C8.80173 2.79999 9.04208 3.23945 9.11001 3.72C9.23662 4.68007 9.47145 5.62273 9.81001 6.53C9.94455 6.88792 9.97366 7.27691 9.89391 7.65088C9.81415 8.02485 9.62886 8.36811 9.36001 8.64L8.09001 9.91C9.51356 12.4135 11.5865 14.4865 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9752 14.1859 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5286 19.3199 14.7634 20.28 14.89C20.7658 14.9585 21.2094 15.2032 21.5265 15.5775C21.8437 15.9518 22.0122 16.4296 22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact__detail-info">
+                                <span class="contact__detail-label">WhatsApp</span>
+                                <span class="contact__detail-value">3534-817463</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact__detail-info">
+                                <span class="contact__detail-label">Horarios</span>
+                                <span class="contact__detail-value">Lunes a Domingo: 7:00 – 24:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact__form-container" data-animate="fade-up" data-delay="200">
+                    <form class="contact__form" id="reservationForm">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nombre</label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="Tu nombre" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder="Tu teléfono" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="date" class="form__label">Fecha</label>
+                            <input type="date" id="date" name="date" class="form__input" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="people" class="form__label">Cantidad de personas</label>
+                            <select id="people" name="people" class="form__input" required>
+                                <option value="">Seleccioná</option>
+                                <option value="1-2">1-2 personas</option>
+                                <option value="3-4">3-4 personas</option>
+                                <option value="5-6">5-6 personas</option>
+                                <option value="7-10">7-10 personas</option>
+                                <option value="10+">Más de 10 personas</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje (opcional)</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" placeholder="¿Algún detalle especial?" rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary form__button">Reservar por WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <span class="footer__logo-casi">Casi un</span>
+                        <span class="footer__logo-bar">Bar</span>
+                        <span class="footer__logo-sub">Resto · Bar</span>
+                    </div>
+                    <p class="footer__tagline">Sabor casero siempre.</p>
+                </div>
+                
+                <div class="footer__info">
+                    <h4 class="footer__title">Contacto</h4>
+                    <p class="footer__text">Corrientes 630, Centro<br>Villa María, Córdoba</p>
+                    <p class="footer__text">WhatsApp: 3534-817463</p>
+                    <p class="footer__text">Lunes a Domingo: 7:00 – 24:00</p>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 class="footer__title">Navegación</h4>
+                    <a href="#inicio" class="footer__link">Inicio</a>
+                    <a href="#menu" class="footer__link">Menú</a>
+                    <a href="#eventos" class="footer__link">Eventos</a>
+                    <a href="#galeria" class="footer__link">Galería</a>
+                    <a href="#contacto" class="footer__link">Contacto</a>
+                </div>
+                
+                <div class="footer__social">
+                    <h4 class="footer__title">Seguinos</h4>
+                    <a href="https://www.instagram.com/casiunbar/" class="footer__social-link" target="_blank" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer__map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Corrientes+630+Centro+Villa+Maria+Cordoba+Argentina&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Casi un Bar. Todos los derechos reservados.</p>
+                <a href="https://tuweben3dias.com" class="footer__credit" target="_blank">Diseñado por tuweben3dias.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5493534817463?text=Hola!%20Quiero%20hacer%20una%20consulta%20a%20Casi%20un%20Bar" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
+        </svg>
+    </a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
